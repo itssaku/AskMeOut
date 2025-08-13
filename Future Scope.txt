@@ -1,0 +1,10 @@
+1) Use bcrypt for encryption i.e. password hashing(instead of crypto)
+2) Add multiple images  at a time feature
+3)Use Whisper ai api for speech recognition(costly)
+4) Use gpt 4 model
+5) Title of thread ke liye ai call for summarizing the chat of thread (Now we are just using the question of first one)
+
+6)Use cnn for image classification 
+
+//Now we are using ocr to extract text out of images and pass it to predict subject,  
+later  if no text found or little found like diagramatic  u r having something then run a cnn model for it 

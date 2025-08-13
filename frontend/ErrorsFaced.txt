@@ -1,0 +1,35 @@
+
+
+1)for async operationi was alling but  i was not awaiting
+
+2) Was calling api but it wasnt hitting (i thought there s mistake in my code but the api wasnot free)
+
+3)App.jsx:60 
+ GET http://localhost:3003/check-auth net::ERR_CONNECTION_REFUSED
+checkAuth	@	App.jsx:60
+(anonymous)	@	App.jsx:70.  
+
+Reasons : Backend was not running 
+
+4)easyocr errors
+
+
+5) const newContent=await extractTextFromImage(image);   //image url or path is there
+
+            console.log('Predicted Subject');
+
+            newContent=content+newContent;
+
+
+        //newContent needs tobe  let as we are changing it afterards
+
+
+  6) My extractTextFromImage  was  not treating cloudary file path as file, it wont treat blob filepath(local) as file so first we have to download img by url then carry out processing
+
+//
+  Another way :Take ai response to question of first 4-5 linesand  sent it to our subject classifier it will classify (EASy and less time consuming ) 
+
+  7) but still extracttext is coming as undefined
+
+
+  8)was sending image to api through base64 but it was getting heavy (so i passed my clodnary url)

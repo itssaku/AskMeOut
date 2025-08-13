@@ -1,0 +1,59 @@
+Immediate actions : 
+
+1) Title of thread = message of first chat of thred .✅  (cAll ai afterwards= can increase cost)
+
+2) subject automatically aayega (ML classifier) :
+  a)only text classification ✅
+
+  b) do now image based classificatioon too if somebody s input is image + text then classify it into subjects :
+
+  //when user send  an image we run ocr to extract text and then we send that text + atual text to subject classifier
+
+  //
+  Another way :Take ai response to question of first 4-5 line sand  sent it to our subject classifier it will classify (EASy and less time consuming ) , but if image  dont contain academic question its  still sent to api
+
+  (Use ai summarizer instead for title and subject )  [See abt olama  whether its a free  api llm]
+
+3)Storing image to backend (store paths only and actual imaage on cloud)   [using cloudnary as its free =see whether image is stored securely as encrypted(Try to explore this)]  {Stored as unsigned}   ✅
+
+3) ML MODEL to identify academic  vs non academic questions   
+
+4)RAG ( especiaally for NEET because its factual) [MORE IMPORTANT FEATURE]
+
+5)For each thread send the whole previous data  of that thread to know the context,so it feels like chat(short term memory of user)=  can send latest 5 to 10 doubts instead  of whole 
+
+6)Long term memory (keep context of previous messages or summary of it) 
+
+7)add  to the messgae :personalized prompt too (You are a tutor =>  give ans inconversationalway)
+
+
+
+
+//UI: 
+
+No message in a thread dont create a thread
+
+5)When message is sent : it shoulD show its sent , wait response is coming ,and then send button is diablled .
+
+6)UI  enhancements for dashboard
+
+7) Store syllabus and notes, standard books in cards
+
+8) A friendly message telling for new doubts go to new chat . for doubts regarding same question can use the same chat thread (better for u )
+
+9)Further UI enhancements (Whatever u wish)
+
+
+10)Mobile responsivenessfor chat page (need to do)
+
+
+IMP:(Interms of security)
+
+1)Later, when you deploy, you can restrict to your server’s IP for security.
+
+2) can  store  images on cloudnary as signed
+
+
+
+
+
